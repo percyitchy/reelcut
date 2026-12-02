@@ -27,9 +27,6 @@ export default function RootLayout({
 		<html lang="en" suppressHydrationWarning>
 			<head>
 				<BotIdClient protect={protectedRoutes} />
-				{/* Vercel Web Analytics */}
-				<Script id="vercel-analytics-queue" strategy="afterInteractive">{`window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};`}</Script>
-				<Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
 				{process.env.NODE_ENV === "development" && (
 					<>
 						<Script
